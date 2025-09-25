@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="shift_types">
+        <item>شیفت صبح</item>
+        <item>شیفت عصر</item>
+        <item>شیفت شب</item>
+        <item>شیفت استراحت</item>
+    </string-array>
+</resources>
